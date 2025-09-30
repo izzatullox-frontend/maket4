@@ -1,0 +1,175 @@
+*{
+    text-decoration: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+font-family: sans-serif;
+    
+}
+
+   .container{
+    width: 1110px;
+    margin: 0 auto;
+      
+}
+.navbar{
+    margin-top: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar ul{
+    display: flex;
+}
+.navbar a{
+    display: flex;  
+    color: #1a1919;
+    font-weight: 400;
+    font-size: 16px;
+    padding: 23px 14px;
+    transition: 0.3s;
+}
+
+.header-img{
+    margin-top: 120px;
+}
+
+.header-text{
+    margin-top: 120px;
+}
+.header{
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 83px;
+    margin-bottom: 170px;
+}
+
+button{
+    text-align: center;
+    width: 440px;
+    height: 51px;
+border-radius: 32px;
+border-width: 1px;
+background-color: #4262FF;
+}
+
+.header-text h1{
+    width: 285px;
+font-size: 48px;
+font-weight: 400;
+
+
+}
+
+.header-text p{
+
+    margin-top: 24px;
+    margin-bottom: 42px;
+    width: 424px;
+height: 48px;
+font-size: 18px;
+font-weight: 400;
+}
+
+
+
+.container{
+    gap: 116px;
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+
+}
+
+
+.container-text h1{
+    width: 285px;
+font-size: 48px;
+font-weight: 400;
+
+
+}
+
+.container-text p{
+ 
+    width: 424px;
+height: 48px;
+font-size: 18px;
+font-weight: 400;
+}
+
+a{
+       margin-top: 20px;
+    margin-bottom: 42px;
+}
+
+.main{
+    gap: 116px;
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+
+}
+
+.main-img{
+    margin-top: 10px;
+    margin-right: 145px;
+}
+
+.main-text{
+    margin-top: 120px;
+}
+
+.button{
+     background-color: #050038; 
+  border: 1px solid red;
+    width: 1120px;
+height: 584px;
+margin: 0 auto;
+border-radius: 16px;
+text-align: center;
+}
+
+
+.button h1{
+    margin-top: 118px;
+    width: 661px;
+margin-left: 230px;
+font-weight: 400;
+color: #FFFFFF;
+}
+
+.button p{
+    margin-top: 19px;
+ width: 525px;
+font-weight: 400;
+margin-left: 280px;
+font-size: 18px;
+    color: #FFFFFF99;
+
+}
+.button a{
+    width: 269px;
+
+font-weight: 400;
+
+font-size: 18px;
+color: #FFFFFF99;
+}
+
+.vv{
+
+    margin-top: 138px;
+}
+
+.button button{
+    margin-top: 40px;
+width: 187px;
+font-weight: 400;
+font-size: 18px;
+text-align: center;
+
+}
